@@ -42,41 +42,41 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `0.10.4` (2026-10-23)
-- **Last commit**: 2026-11-23
+- **Latest**: `0.10.5` (2026-11-28)
+- **Last commit**: 2026-11-28
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 4,480 · **Forks**: 88 · **Open issues**: 137 · **Contributors**: 23
+- **Stars**: 4,482 · **Forks**: 88 · **Open issues**: 137 · **Contributors**: 23
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 35 · **Open PRs**: 0 · **Closed issues**: 132 · **Open issues**: 5 · **Commits**: 1719
+- **Releases**: 48 · **Merged PRs**: 35 · **Open PRs**: 0 · **Closed issues**: 132 · **Open issues**: 5 · **Commits**: 1720
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 30 |
-| last60d | 2026-09-29 | 1 | 0 | 0 | 1 | 0 | 273 |
-| 90d | 2026-08-30 | 2 | 0 | 0 | 1 | 0 | 278 |
-| last180d | 2026-06-01 | 3 | 1 | 0 | 2 | 0 | 346 |
-| 360d | 2025-12-03 | 7 | 1 | 0 | 4 | 0 | 713 |
-| last720d | 2024-12-08 | 14 | 2 | 0 | 20 | 0 | 854 |
+| 30d | 2026-10-30 | 1 | 0 | 0 | 0 | 0 | 31 |
+| last60d | 2026-09-30 | 2 | 0 | 0 | 1 | 0 | 274 |
+| 90d | 2026-08-31 | 3 | 0 | 0 | 1 | 0 | 274 |
+| last180d | 2026-06-02 | 4 | 1 | 0 | 2 | 0 | 337 |
+| 360d | 2025-12-04 | 8 | 1 | 0 | 4 | 0 | 698 |
+| last720d | 2024-12-09 | 15 | 2 | 0 | 20 | 0 | 855 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [fselect-0.10.4-1.x86_64.rpm](https://github.com/jhspetersson/fselect/releases/download/0.10.4/fselect-0.10.4-1.x86_64.rpm) | 3.0 MiB | `runtime/rpm/x86_64` |
-| [fselect-aarch64-linux-musl.gz](https://github.com/jhspetersson/fselect/releases/download/0.10.4/fselect-aarch64-linux-musl.gz) | 3.7 MiB | `native/linux/arm64/musl` |
-| [fselect-aarch64-linux.gz](https://github.com/jhspetersson/fselect/releases/download/0.10.4/fselect-aarch64-linux.gz) | 3.6 MiB | `native/linux/arm64` |
-| [fselect-aarch64-mac.gz](https://github.com/jhspetersson/fselect/releases/download/0.10.4/fselect-aarch64-mac.gz) | 3.3 MiB | `other` |
-| [fselect-x86_64-linux-musl.gz](https://github.com/jhspetersson/fselect/releases/download/0.10.4/fselect-x86_64-linux-musl.gz) | 3.9 MiB | `native/linux/x64/musl` |
-| [fselect-x86_64-linux.gz](https://github.com/jhspetersson/fselect/releases/download/0.10.4/fselect-x86_64-linux.gz) | 3.9 MiB | `native/linux/x64` |
-| [fselect-x86_64-win.zip](https://github.com/jhspetersson/fselect/releases/download/0.10.4/fselect-x86_64-win.zip) | 3.6 MiB | `other` |
-| [fselect_0.10.4-1_amd64.deb](https://github.com/jhspetersson/fselect/releases/download/0.10.4/fselect_0.10.4-1_amd64.deb) | 2.8 MiB | `runtime/deb/amd64` |
+| [fselect-0.10.5-1.x86_64.rpm](https://github.com/jhspetersson/fselect/releases/download/0.10.5/fselect-0.10.5-1.x86_64.rpm) | 2.4 MiB | `runtime/rpm/x86_64` |
+| [fselect-aarch64-linux-musl.gz](https://github.com/jhspetersson/fselect/releases/download/0.10.5/fselect-aarch64-linux-musl.gz) | 3.0 MiB | `native/linux/arm64/musl` |
+| [fselect-aarch64-linux.gz](https://github.com/jhspetersson/fselect/releases/download/0.10.5/fselect-aarch64-linux.gz) | 2.9 MiB | `native/linux/arm64` |
+| [fselect-aarch64-mac.gz](https://github.com/jhspetersson/fselect/releases/download/0.10.5/fselect-aarch64-mac.gz) | 2.6 MiB | `other` |
+| [fselect-x86_64-linux-musl.gz](https://github.com/jhspetersson/fselect/releases/download/0.10.5/fselect-x86_64-linux-musl.gz) | 3.2 MiB | `native/linux/x64/musl` |
+| [fselect-x86_64-linux.gz](https://github.com/jhspetersson/fselect/releases/download/0.10.5/fselect-x86_64-linux.gz) | 3.1 MiB | `native/linux/x64` |
+| [fselect-x86_64-win.zip](https://github.com/jhspetersson/fselect/releases/download/0.10.5/fselect-x86_64-win.zip) | 3.0 MiB | `other` |
+| [fselect_0.10.5-1_amd64.deb](https://github.com/jhspetersson/fselect/releases/download/0.10.5/fselect_0.10.5-1_amd64.deb) | 2.2 MiB | `runtime/deb/amd64` |
 
 ## Improve this data
 
@@ -87,4 +87,4 @@ Install metadata for fselect lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:53:45Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:53:14Z._
