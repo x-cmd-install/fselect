@@ -6,7 +6,7 @@
   visiblename: fselect
   version: 0.10.4
   origversion: 0.10.4-alt1
-  status: newest
+  status: outdated
   summary: Find files with SQL-like queries
   maintainers:
     - serjigva@altlinux.org
@@ -20,7 +20,7 @@
   visiblename: fselect
   version: 0.10.4
   origversion: 0.10.4-2
-  status: newest
+  status: outdated
   summary: Find files with SQL-like queries
   maintainers:
     - asm0dey@aur
@@ -30,8 +30,8 @@
   srcname: fselect-bin
   binname: fselect-bin
   visiblename: fselect-bin
-  version: 0.10.4
-  origversion: 0.10.4-3
+  version: 0.10.5
+  origversion: 0.10.5-3
   status: newest
   summary: Find files with SQL-like queries
   maintainers:
@@ -55,12 +55,12 @@
   visiblename: fselect
   version: 0.10.4
   origversion: null
-  status: newest
+  status: outdated
   summary: Find files with SQL-like queries
 - repo: crates_io
   srcname: fselect
   visiblename: fselect
-  version: 0.10.4
+  version: 0.10.5
   origversion: null
   status: newest
   summary: Find files with SQL-like queries
@@ -104,7 +104,7 @@
 - repo: homebrew
   srcname: fselect
   visiblename: fselect
-  version: 0.10.4
+  version: 0.10.5
   origversion: null
   status: newest
   summary: Find files with SQL-like queries
@@ -162,7 +162,7 @@
   srcname: sysutils/fselect
   binname: fselect
   visiblename: fselect
-  version: 0.10.4
+  version: 0.10.5
   origversion: null
   status: newest
   summary: Find files with SQL-like queries
@@ -249,8 +249,8 @@
   srcname: fselect-git
   binname: fselect-git
   visiblename: fselect-git
-  version: 42d1f169
-  origversion: 42d1f169-1
+  version: b6241e09
+  origversion: b6241e09-1
   status: rolling
   summary: Find files with SQL-like queries
   maintainers:
@@ -274,7 +274,7 @@
   subrepo: main
   binname: fselect
   visiblename: fselect
-  version: 0.10.4
+  version: 0.10.5
   origversion: null
   status: newest
   licenses:
@@ -283,7 +283,7 @@
   srcname: fselect
   binname: fselect
   visiblename: fselect
-  version: 0.10.4
+  version: 0.10.5
   origversion: null
   status: newest
   summary: Find files with SQL-like queries
