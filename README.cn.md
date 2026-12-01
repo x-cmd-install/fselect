@@ -24,16 +24,6 @@ x install fselect
 | Bash | 17 | 1 | 3 | 1 |
 | Dockerfile | 5 | 0 | 3 | 1 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **3.4 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
-- **SAST** (0/10) — no SAST tool detected
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/jhspetersson/fselect>
@@ -58,12 +48,12 @@ x install fselect
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 0 | 0 | 0 | 0 | 31 |
-| last60d | 2026-10-01 | 2 | 0 | 0 | 1 | 0 | 274 |
-| 90d | 2026-09-01 | 3 | 0 | 0 | 1 | 0 | 274 |
-| last180d | 2026-06-03 | 4 | 1 | 0 | 2 | 0 | 337 |
-| 360d | 2025-12-05 | 8 | 1 | 0 | 4 | 0 | 698 |
-| last720d | 2024-12-10 | 15 | 2 | 0 | 20 | 0 | 855 |
+| 30d | 2026-11-01 | 1 | 0 | 0 | 0 | 0 | 31 |
+| last60d | 2026-10-02 | 2 | 0 | 0 | 1 | 0 | 274 |
+| 90d | 2026-09-02 | 3 | 0 | 0 | 1 | 0 | 274 |
+| last180d | 2026-06-04 | 4 | 1 | 0 | 2 | 0 | 337 |
+| 360d | 2025-12-06 | 8 | 1 | 0 | 4 | 0 | 698 |
+| last720d | 2024-12-11 | 15 | 2 | 0 | 20 | 0 | 855 |
 
 ## Release 资产
 
@@ -97,4 +87,4 @@ fselect 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T10:34:43Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T17:30:12Z._

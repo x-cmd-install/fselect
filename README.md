@@ -24,16 +24,6 @@ Total: **41,428** lines of code across **80** files in the top 5 languages.
 | Bash | 17 | 1 | 3 | 1 |
 | Dockerfile | 5 | 0 | 3 | 1 |
 
-## OpenSSF Scorecard
-
-Overall score: **3.4 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
-- **SAST** (0/10) — no SAST tool detected
-
 ## Source
 
 - **Upstream**: <https://github.com/jhspetersson/fselect>
@@ -58,12 +48,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 0 | 0 | 0 | 0 | 31 |
-| last60d | 2026-10-01 | 2 | 0 | 0 | 1 | 0 | 274 |
-| 90d | 2026-09-01 | 3 | 0 | 0 | 1 | 0 | 274 |
-| last180d | 2026-06-03 | 4 | 1 | 0 | 2 | 0 | 337 |
-| 360d | 2025-12-05 | 8 | 1 | 0 | 4 | 0 | 698 |
-| last720d | 2024-12-10 | 15 | 2 | 0 | 20 | 0 | 855 |
+| 30d | 2026-11-01 | 1 | 0 | 0 | 0 | 0 | 31 |
+| last60d | 2026-10-02 | 2 | 0 | 0 | 1 | 0 | 274 |
+| 90d | 2026-09-02 | 3 | 0 | 0 | 1 | 0 | 274 |
+| last180d | 2026-06-04 | 4 | 1 | 0 | 2 | 0 | 337 |
+| 360d | 2025-12-06 | 8 | 1 | 0 | 4 | 0 | 698 |
+| last720d | 2024-12-11 | 15 | 2 | 0 | 20 | 0 | 855 |
 
 ## Release assets
 
@@ -97,4 +87,4 @@ Install metadata for fselect lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:34:42Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:30:12Z._
