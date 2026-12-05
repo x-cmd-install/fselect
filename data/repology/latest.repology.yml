@@ -76,6 +76,29 @@
     - lcook@freebsd.org
   categories:
     - sysutils
+- repo: termux
+  srcname: fselect
+  binname: fselect
+  visiblename: fselect
+  version: 0.10.5
+  origversion: null
+  status: newest
+  summary: Find files with SQL-like queries
+  maintainers:
+    - termux@github
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: fselect
+  binname: fselect
+  visiblename: fselect
+  version: 0.10.3
+  origversion: 0.10.3_1
+  status: outdated
+  summary: Find files with SQL-like queries
+  maintainers:
+    - orphan@voidlinux.org
+  licenses:
+    - Apache-2.0 OR MIT
 - repo: gentoo_ovl_guru
   srcname: sys-apps/fselect
   visiblename: sys-apps/fselect
@@ -233,6 +256,18 @@
   licenses:
     - Apache-2.0
     - MIT
+- repo: nix_stable_26_11
+  srcname: fselect
+  visiblename: fselect
+  version: 0.10.3
+  origversion: null
+  status: outdated
+  summary: Find files with SQL-like queries
+  maintainers:
+    - mail@beyermatthias.de
+  licenses:
+    - Apache-2.0
+    - MIT
 - repo: nix_unstable
   srcname: fselect
   visiblename: fselect
@@ -279,26 +314,3 @@
   status: newest
   licenses:
     - Apache-2.0|MIT
-- repo: termux
-  srcname: fselect
-  binname: fselect
-  visiblename: fselect
-  version: 0.10.5
-  origversion: null
-  status: newest
-  summary: Find files with SQL-like queries
-  maintainers:
-    - termux@github
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: fselect
-  binname: fselect
-  visiblename: fselect
-  version: 0.10.3
-  origversion: 0.10.3_1
-  status: outdated
-  summary: Find files with SQL-like queries
-  maintainers:
-    - orphan@voidlinux.org
-  licenses:
-    - Apache-2.0 OR MIT
