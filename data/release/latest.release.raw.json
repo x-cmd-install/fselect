@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 2768620,
       "digest": "sha256:499d75e104b8f42f1d6b734a1e276ad1ccddb7744e1e6d879a9a207d7af8b06a",
-      "download_count": 18,
+      "download_count": 22,
       "created_at": "2026-11-28T11:21:39Z",
       "updated_at": "2026-11-28T11:21:39Z",
       "browser_download_url": "https://github.com/jhspetersson/fselect/releases/download/0.10.5/fselect-aarch64-mac.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3317271,
       "digest": "sha256:e3cd32dc0318b510be46f02fe4e59738292325b14c2dfe04396439cf36e6ccd0",
-      "download_count": 69,
+      "download_count": 76,
       "created_at": "2026-11-28T11:20:46Z",
       "updated_at": "2026-11-28T11:20:46Z",
       "browser_download_url": "https://github.com/jhspetersson/fselect/releases/download/0.10.5/fselect-x86_64-linux-musl.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 3275163,
       "digest": "sha256:e8f8c817ed961655e7f3edf6011b04ceb3b18bc623844e22016010bec4881ad7",
-      "download_count": 32,
+      "download_count": 35,
       "created_at": "2026-11-28T11:20:43Z",
       "updated_at": "2026-11-28T11:20:43Z",
       "browser_download_url": "https://github.com/jhspetersson/fselect/releases/download/0.10.5/fselect-x86_64-linux.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3122377,
       "digest": "sha256:b63aa782084074a3957da195985ce2964d66326d45aab7e22875d83da745478e",
-      "download_count": 219,
+      "download_count": 236,
       "created_at": "2026-11-28T11:21:21Z",
       "updated_at": "2026-11-28T11:21:21Z",
       "browser_download_url": "https://github.com/jhspetersson/fselect/releases/download/0.10.5/fselect-x86_64-win.zip"
