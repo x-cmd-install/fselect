@@ -14,11 +14,11 @@ x install fselect
 
 ## Code insight
 
-Total: **41,428** lines of code across **80** files in the top 5 languages.
+Total: **41,761** lines of code across **80** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 41,214 | 659 | 4,528 | 73 |
+| Rust | 41,547 | 659 | 4,559 | 73 |
 | Svg | 102 | 22 | 27 | 4 |
 | Toml | 90 | 0 | 9 | 1 |
 | Bash | 17 | 1 | 3 | 1 |
@@ -33,27 +33,27 @@ Total: **41,428** lines of code across **80** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.10.5` (2026-11-28)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-10
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 4,483 · **Forks**: 88 · **Open issues**: 137 · **Contributors**: 23
+- **Stars**: 4,484 · **Forks**: 88 · **Open issues**: 137 · **Contributors**: 23
 
 ## Totals (cumulative)
 
-- **Releases**: 48 · **Merged PRs**: 35 · **Open PRs**: 0 · **Closed issues**: 132 · **Open issues**: 5 · **Commits**: 1720
+- **Releases**: 48 · **Merged PRs**: 35 · **Open PRs**: 0 · **Closed issues**: 132 · **Open issues**: 5 · **Commits**: 1726
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 0 | 0 | 0 | 0 | 8 |
-| last60d | 2026-10-10 | 2 | 0 | 0 | 1 | 0 | 234 |
-| 90d | 2026-09-10 | 2 | 0 | 0 | 1 | 0 | 274 |
-| last180d | 2026-06-12 | 4 | 0 | 0 | 2 | 0 | 321 |
-| 360d | 2025-12-14 | 7 | 1 | 0 | 4 | 0 | 696 |
-| last720d | 2024-12-19 | 15 | 2 | 0 | 18 | 0 | 851 |
+| 30d | 2026-11-10 | 1 | 0 | 0 | 0 | 0 | 14 |
+| last60d | 2026-10-11 | 2 | 0 | 0 | 1 | 0 | 240 |
+| 90d | 2026-09-11 | 2 | 0 | 0 | 1 | 0 | 280 |
+| last180d | 2026-06-13 | 4 | 0 | 0 | 2 | 0 | 327 |
+| 360d | 2025-12-15 | 7 | 1 | 0 | 4 | 0 | 702 |
+| last720d | 2024-12-20 | 14 | 2 | 0 | 18 | 0 | 853 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for fselect lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:15:21Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:27:39Z._
