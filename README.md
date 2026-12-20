@@ -48,12 +48,12 @@ Total: **41,761** lines of code across **80** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 0 | 0 | 0 | 0 | 13 |
-| last60d | 2026-10-20 | 2 | 0 | 0 | 0 | 0 | 95 |
-| 90d | 2026-09-20 | 2 | 0 | 0 | 1 | 0 | 280 |
-| last180d | 2026-06-22 | 4 | 0 | 0 | 2 | 0 | 325 |
-| 360d | 2025-12-24 | 7 | 1 | 0 | 4 | 0 | 702 |
-| last720d | 2024-12-29 | 14 | 2 | 0 | 18 | 0 | 847 |
+| 30d | 2026-11-20 | 1 | 0 | 0 | 0 | 0 | 7 |
+| last60d | 2026-10-21 | 2 | 0 | 0 | 0 | 0 | 40 |
+| 90d | 2026-09-21 | 2 | 0 | 0 | 1 | 0 | 280 |
+| last180d | 2026-06-23 | 4 | 0 | 0 | 2 | 0 | 322 |
+| 360d | 2025-12-25 | 7 | 1 | 0 | 4 | 0 | 702 |
+| last720d | 2024-12-30 | 14 | 2 | 0 | 18 | 0 | 847 |
 
 ## Release assets
 
@@ -68,6 +68,16 @@ Total: **41,761** lines of code across **80** files in the top 5 languages.
 | [fselect-x86_64-win.zip](https://github.com/jhspetersson/fselect/releases/download/0.10.5/fselect-x86_64-win.zip) | 3.0 MiB | `other` |
 | [fselect_0.10.5-1_amd64.deb](https://github.com/jhspetersson/fselect/releases/download/0.10.5/fselect_0.10.5-1_amd64.deb) | 2.2 MiB | `runtime/deb/amd64` |
 
+## Distribution status
+
+Reported by **24** distros on [repology.org](https://repology.org/project/fselect). **7** are ✅ on the latest upstream release, **15** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.10.5` | ✅ latest |
+| Nix unstable | `0.10.3` | ⚠️ outdated |
+| Void | `0.10.3` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for fselect lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `fselect` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -77,4 +87,4 @@ Install metadata for fselect lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:30:21Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:23:22Z._
