@@ -1,12 +1,41 @@
+- repo: chocolatey
+  binname: fselect
+  visiblename: fselect
+  version: 0.10.4
+  origversion: null
+  status: outdated
+  summary: Find files with SQL-like queries
+- repo: crates_io
+  srcname: fselect
+  visiblename: fselect
+  version: 0.10.5
+  origversion: null
+  status: newest
+  summary: Find files with SQL-like queries
+- repo: rpmsphere
+  srcname: fselect
+  binnames:
+    - fselect
+    - fselect-debuginfo
+    - fselect-debugsource
+  visiblename: fselect
+  version: 0.8.1
+  origversion: 0.8.1-1
+  status: outdated
+  summary: fselect - Find files with SQL-like queries
+  licenses:
+    - MIT
+  categories:
+    - Development/Languages/Other
 - repo: altsisyphus
   srcname: fselect
   binnames:
     - fselect
     - fselect-debuginfo
   visiblename: fselect
-  version: 0.10.4
-  origversion: 0.10.4-alt1
-  status: outdated
+  version: 0.10.5
+  origversion: 0.10.5-alt1
+  status: newest
   summary: Find files with SQL-like queries
   maintainers:
     - serjigva@altlinux.org
@@ -50,55 +79,18 @@
     - asm0dey@aur
   licenses:
     - MIT
-- repo: chocolatey
-  binname: fselect
-  visiblename: fselect
-  version: 0.10.4
-  origversion: null
-  status: outdated
-  summary: Find files with SQL-like queries
-- repo: crates_io
-  srcname: fselect
-  visiblename: fselect
-  version: 0.10.5
-  origversion: null
-  status: newest
-  summary: Find files with SQL-like queries
 - repo: freebsd
   srcname: sysutils/fselect
   binname: fselect
   visiblename: sysutils/fselect
   version: 0.8.6
-  origversion: 0.8.6_22
+  origversion: 0.8.6_23
   status: outdated
   summary: Find files with SQL-like queries
   maintainers:
-    - lcook@freebsd.org
+    - ports@freebsd.org
   categories:
     - sysutils
-- repo: termux
-  srcname: fselect
-  binname: fselect
-  visiblename: fselect
-  version: 0.10.5
-  origversion: null
-  status: newest
-  summary: Find files with SQL-like queries
-  maintainers:
-    - termux@github
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: fselect
-  binname: fselect
-  visiblename: fselect
-  version: 0.10.3
-  origversion: 0.10.3_1
-  status: outdated
-  summary: Find files with SQL-like queries
-  maintainers:
-    - orphan@voidlinux.org
-  licenses:
-    - Apache-2.0 OR MIT
 - repo: gentoo_ovl_guru
   srcname: sys-apps/fselect
   visiblename: sys-apps/fselect
@@ -284,27 +276,12 @@
   srcname: fselect-git
   binname: fselect-git
   visiblename: fselect-git
-  version: b6241e09
-  origversion: b6241e09-1
+  version: 633018cd
+  origversion: 633018cd-1
   status: rolling
   summary: Find files with SQL-like queries
   maintainers:
     - diegomagdaleno@pm.me
-- repo: rpmsphere
-  srcname: fselect
-  binnames:
-    - fselect
-    - fselect-debuginfo
-    - fselect-debugsource
-  visiblename: fselect
-  version: 0.8.1
-  origversion: 0.8.1-1
-  status: outdated
-  summary: fselect - Find files with SQL-like queries
-  licenses:
-    - MIT
-  categories:
-    - Development/Languages/Other
 - repo: scoop
   subrepo: main
   binname: fselect
@@ -314,3 +291,26 @@
   status: newest
   licenses:
     - Apache-2.0|MIT
+- repo: termux
+  srcname: fselect
+  binname: fselect
+  visiblename: fselect
+  version: 0.10.5
+  origversion: null
+  status: newest
+  summary: Find files with SQL-like queries
+  maintainers:
+    - termux@github
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: fselect
+  binname: fselect
+  visiblename: fselect
+  version: 0.10.3
+  origversion: 0.10.3_1
+  status: outdated
+  summary: Find files with SQL-like queries
+  maintainers:
+    - orphan@voidlinux.org
+  licenses:
+    - Apache-2.0 OR MIT
