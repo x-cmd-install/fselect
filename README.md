@@ -24,16 +24,6 @@ Total: **41,761** lines of code across **80** files in the top 5 languages.
 | Bash | 17 | 1 | 3 | 1 |
 | Dockerfile | 5 | 0 | 3 | 1 |
 
-## OpenSSF Scorecard
-
-Overall score: **3.4 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-
 ## Source
 
 - **Upstream**: <https://github.com/jhspetersson/fselect>
@@ -48,7 +38,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,488 · **Forks**: 87 · **Open issues**: 137 · **Contributors**: 23
+- **Stars**: 4,489 · **Forks**: 87 · **Open issues**: 137 · **Contributors**: 23
 
 ## Totals (cumulative)
 
@@ -58,12 +48,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 0 | 0 | 0 | 0 | 7 |
-| last60d | 2026-10-22 | 2 | 0 | 0 | 0 | 0 | 40 |
-| 90d | 2026-09-22 | 2 | 0 | 0 | 1 | 0 | 280 |
-| last180d | 2026-06-24 | 4 | 0 | 0 | 2 | 0 | 322 |
-| 360d | 2025-12-26 | 7 | 1 | 0 | 4 | 0 | 702 |
-| last720d | 2024-12-31 | 14 | 2 | 0 | 18 | 0 | 847 |
+| 30d | 2026-11-22 | 1 | 0 | 0 | 0 | 0 | 7 |
+| last60d | 2026-10-23 | 2 | 0 | 0 | 0 | 0 | 40 |
+| 90d | 2026-09-23 | 2 | 0 | 0 | 1 | 0 | 280 |
+| last180d | 2026-06-25 | 4 | 0 | 0 | 2 | 0 | 322 |
+| 360d | 2025-12-27 | 7 | 1 | 0 | 4 | 0 | 702 |
+| last720d | 2025-01-01 | 14 | 2 | 0 | 18 | 0 | 847 |
 
 ## Release assets
 
@@ -87,4 +77,4 @@ Install metadata for fselect lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:58:41Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:34:29Z._
