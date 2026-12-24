@@ -24,6 +24,16 @@ Total: **41,761** lines of code across **80** files in the top 5 languages.
 | Bash | 17 | 1 | 3 | 1 |
 | Dockerfile | 5 | 0 | 3 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **3.4 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/jhspetersson/fselect>
@@ -38,7 +48,7 @@ Total: **41,761** lines of code across **80** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,489 · **Forks**: 87 · **Open issues**: 137 · **Contributors**: 23
+- **Stars**: 4,492 · **Forks**: 87 · **Open issues**: 137 · **Contributors**: 23
 
 ## Totals (cumulative)
 
@@ -48,12 +58,12 @@ Total: **41,761** lines of code across **80** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 0 | 0 | 0 | 0 | 7 |
-| last60d | 2026-10-24 | 1 | 0 | 0 | 0 | 0 | 40 |
-| 90d | 2026-09-24 | 2 | 0 | 0 | 1 | 0 | 280 |
-| last180d | 2026-06-26 | 4 | 0 | 0 | 2 | 0 | 322 |
-| 360d | 2025-12-28 | 7 | 1 | 0 | 4 | 0 | 702 |
-| last720d | 2025-01-02 | 14 | 2 | 0 | 18 | 0 | 847 |
+| 30d | 2026-11-24 | 1 | 0 | 0 | 0 | 0 | 7 |
+| last60d | 2026-10-25 | 1 | 0 | 0 | 0 | 0 | 40 |
+| 90d | 2026-09-25 | 2 | 0 | 0 | 1 | 0 | 280 |
+| last180d | 2026-06-27 | 4 | 0 | 0 | 2 | 0 | 322 |
+| 360d | 2025-12-29 | 7 | 1 | 0 | 4 | 0 | 702 |
+| last720d | 2025-01-03 | 14 | 2 | 0 | 18 | 0 | 847 |
 
 ## Release assets
 
@@ -68,16 +78,6 @@ Total: **41,761** lines of code across **80** files in the top 5 languages.
 | [fselect-x86_64-win.zip](https://github.com/jhspetersson/fselect/releases/download/0.10.5/fselect-x86_64-win.zip) | 3.0 MiB | `other` |
 | [fselect_0.10.5-1_amd64.deb](https://github.com/jhspetersson/fselect/releases/download/0.10.5/fselect_0.10.5-1_amd64.deb) | 2.2 MiB | `runtime/deb/amd64` |
 
-## Distribution status
-
-Reported by **24** distros on [repology.org](https://repology.org/project/fselect). **7** are ✅ on the latest upstream release, **15** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.10.5` | ✅ latest |
-| Nix unstable | `0.10.3` | ⚠️ outdated |
-| Void | `0.10.3` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for fselect lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `fselect` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +87,4 @@ Install metadata for fselect lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:19:39Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:30:49Z._
