@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,493 · **Forks**: 87 · **Open issues**: 137 · **Contributors**: 23
+- **Stars**: 4,494 · **Forks**: 87 · **Open issues**: 137 · **Contributors**: 23
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 0 | 0 | 0 | 0 | 7 |
-| last60d | 2026-10-26 | 1 | 0 | 0 | 0 | 0 | 40 |
-| 90d | 2026-09-26 | 2 | 0 | 0 | 1 | 0 | 280 |
-| last180d | 2026-06-28 | 4 | 0 | 0 | 2 | 0 | 322 |
-| 360d | 2025-12-30 | 7 | 1 | 0 | 4 | 0 | 702 |
-| last720d | 2025-01-04 | 14 | 2 | 0 | 18 | 0 | 847 |
+| 30d | 2026-11-26 | 1 | 0 | 0 | 0 | 0 | 7 |
+| last60d | 2026-10-27 | 1 | 0 | 0 | 0 | 0 | 40 |
+| 90d | 2026-09-27 | 2 | 0 | 0 | 1 | 0 | 280 |
+| last180d | 2026-06-29 | 3 | 0 | 0 | 2 | 0 | 322 |
+| 360d | 2025-12-31 | 7 | 1 | 0 | 4 | 0 | 702 |
+| last720d | 2025-01-05 | 14 | 2 | 0 | 18 | 0 | 847 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for fselect lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:35:04Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:20:00Z._
