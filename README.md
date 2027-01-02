@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,497 · **Forks**: 89 · **Open issues**: 138 · **Contributors**: 23
+- **Stars**: 4,496 · **Forks**: 89 · **Open issues**: 138 · **Contributors**: 23
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 1 | 0 | 1 | 6 |
-| last60d | 2026-11-02 | 1 | 0 | 1 | 0 | 1 | 37 |
-| 90d | 2026-10-03 | 2 | 0 | 1 | 1 | 1 | 280 |
-| last180d | 2026-07-05 | 3 | 0 | 1 | 1 | 1 | 289 |
-| 360d | 2026-01-06 | 7 | 1 | 1 | 4 | 1 | 699 |
-| last720d | 2025-01-11 | 14 | 2 | 1 | 18 | 1 | 846 |
+| 30d | 2026-12-03 | 0 | 0 | 1 | 0 | 1 | 6 |
+| last60d | 2026-11-03 | 1 | 0 | 1 | 0 | 1 | 37 |
+| 90d | 2026-10-04 | 2 | 0 | 1 | 1 | 1 | 280 |
+| last180d | 2026-07-06 | 3 | 0 | 1 | 1 | 1 | 289 |
+| 360d | 2026-01-07 | 7 | 1 | 1 | 4 | 1 | 699 |
+| last720d | 2025-01-12 | 14 | 1 | 1 | 18 | 1 | 846 |
 
 ## Release assets
 
@@ -78,16 +78,6 @@ Lowest-scoring checks:
 | [fselect-x86_64-win.zip](https://github.com/jhspetersson/fselect/releases/download/0.10.5/fselect-x86_64-win.zip) | 3.0 MiB | `other` |
 | [fselect_0.10.5-1_amd64.deb](https://github.com/jhspetersson/fselect/releases/download/0.10.5/fselect_0.10.5-1_amd64.deb) | 2.2 MiB | `runtime/deb/amd64` |
 
-## Distribution status
-
-Reported by **27** distros on [repology.org](https://repology.org/project/fselect). **9** are ✅ on the latest upstream release, **15** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.10.5` | ✅ latest |
-| Nix unstable | `0.10.3` | ⚠️ outdated |
-| Void | `0.10.3` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for fselect lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `fselect` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +87,4 @@ Install metadata for fselect lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:20:37Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:51:29Z._
